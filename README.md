@@ -11,17 +11,8 @@ Catálogo digital de moda feminina com sacola de compras integrada ao WhatsApp.
   - **Celular**: envia as fotos de verdade pelo compartilhamento nativo
   - **Computador**: copia as fotos para a área de transferência e abre o WhatsApp Web
 
-## Como usar
 
-1. Abra o arquivo `index.html` no navegador
-2. Ou hospede em qualquer servidor estático (GitHub Pages, Netlify, etc.)
 
-## Hospedagem no GitHub Pages
-
-1. Crie um repositório no GitHub
-2. Faça upload de todos os arquivos
-3. Vá em **Settings → Pages → Source → main branch**
-4. Seu catálogo ficará disponível em `https://seuusuario.github.io/nome-do-repo`
 
 ## Estrutura
 
