@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Espaço Tati Rodrigues — Moda Feminina</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;1,400&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="header-brand">
+        <svg class="logo-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg" aria-label="Espaço Tati Rodrigues">
+          <defs>
+            <radialGradient id="bgGrad" cx="50%" cy="45%" r="55%">
+              <stop offset="0%" stop-color="#f0a0b8"/>
+              <stop offset="100%" stop-color="#c9607e"/>
+            </radialGradient>
+          </defs>
+          <circle cx="100" cy="100" r="97" fill="none" stroke="#e8849a" stroke-width="1.5" opacity="0.6"/>
+          <circle cx="100" cy="100" r="93" fill="url(#bgGrad)"/>
+          <circle cx="100" cy="100" r="86" fill="none" stroke="rgba(255,255,255,0.25)" stroke-width="1"/>
+          <text x="100" y="106" text-anchor="middle" font-family="Georgia, serif" font-size="62" font-style="italic" fill="white" opacity="0.95" letter-spacing="-3">tr</text>
+          <line x1="60" y1="116" x2="140" y2="116" stroke="rgba(255,255,255,0.45)" stroke-width="0.8"/>
+          <text x="100" y="134" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="600" fill="white" letter-spacing="3" opacity="0.95">ESPAÇO</text>
+          <text x="100" y="150" text-anchor="middle" font-family="Arial, sans-serif" font-size="11" font-weight="500" fill="white" letter-spacing="2.5" opacity="0.95">TATI RODRIGUES</text>
+          <ellipse cx="142" cy="62" rx="2.5" ry="5" fill="rgba(255,255,255,0.9)" transform="rotate(-20,142,62)"/>
+          <path d="M142,60 C150,48 162,46 160,57 C158,64 149,65 142,62" fill="rgba(255,220,230,0.85)" stroke="rgba(255,255,255,0.6)" stroke-width="0.5"/>
+          <path d="M142,60 C134,48 122,46 124,57 C126,64 135,65 142,62" fill="rgba(255,220,230,0.7)" stroke="rgba(255,255,255,0.6)" stroke-width="0.5"/>
+          <path d="M142,64 C150,70 155,78 149,80 C144,82 140,74 142,66" fill="rgba(255,200,215,0.75)" stroke="rgba(255,255,255,0.5)" stroke-width="0.5"/>
+          <path d="M142,64 C134,70 129,78 135,80 C140,82 144,74 142,66" fill="rgba(255,200,215,0.65)" stroke="rgba(255,255,255,0.5)" stroke-width="0.5"/>
+          <circle cx="58" cy="52" r="1.2" fill="rgba(255,255,255,0.7)"/>
+          <circle cx="55" cy="60" r="0.8" fill="rgba(255,255,255,0.5)"/>
+          <circle cx="148" cy="138" r="1" fill="rgba(255,255,255,0.6)"/>
+        </svg>
+        <div class="header-text">
+          <h1>ESPAÇO TATI RODRIGUES</h1>
+          <p>Moda feminina com elegância e carinho</p>
+        </div>
+      </div>
+      <div class="header-actions">
+        <a href="https://www.instagram.com/espacotatirodrigues" target="_blank" class="icon-btn" title="Instagram" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg>
+        </a>
+        <a href="https://wa.me/5511940213407" target="_blank" class="btn-outline" title="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.118 1.535 5.847L.057 23.571l5.877-1.452A11.934 11.934 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.018-1.376l-.36-.213-3.49.862.878-3.407-.235-.371A9.818 9.818 0 1112 21.818z"/></svg>
+          <span>Contato</span>
+        </a>
+        <button class="btn-cart" id="cartBtn" onclick="toggleCart()" aria-label="Sacola">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          <span>Sacola</span>
+          <span class="cart-badge" id="cartBadge" style="display:none">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- CATALOG -->
+  <main class="catalog">
+    <h2 class="catalog-title">Catálogo da Coleção</h2>
+
+    <!-- FILTER -->
+    <div class="filter-bar">
+      <button class="filter-btn active" onclick="filterProducts('todos', this)">Todos</button>
+      <button class="filter-btn" onclick="filterProducts('casacos', this)">Casacos</button>
+      <button class="filter-btn" onclick="filterProducts('echarpes', this)">Echarpes</button>
+    </div>
+
+    <!-- GRID -->
+    <div class="product-grid" id="productGrid"></div>
+  </main>
+
+  <!-- CART PANEL -->
+  <div class="cart-overlay" id="cartOverlay" onclick="toggleCart()"></div>
+  <aside class="cart-panel" id="cartPanel">
+    <div class="cart-header">
+      <h3>Sua Sacola</h3>
+      <button class="cart-close" onclick="toggleCart()" aria-label="Fechar">✕</button>
+    </div>
+    <div class="cart-body" id="cartBody">
+      <div class="cart-empty" id="cartEmpty">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+        <p>Sua sacola está vazia</p>
+      </div>
+      <div id="cartItems"></div>
+    </div>
+    <div class="cart-footer" id="cartFooter" style="display:none">
+      <button class="btn-whatsapp" id="btnWhatsapp" onclick="sendOrder()">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="20" height="20"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/><path d="M12 0C5.373 0 0 5.373 0 12c0 2.124.558 4.118 1.535 5.847L.057 23.571l5.877-1.452A11.934 11.934 0 0012 24c6.627 0 12-5.373 12-12S18.627 0 12 0zm0 21.818a9.818 9.818 0 01-5.018-1.376l-.36-.213-3.49.862.878-3.407-.235-.371A9.818 9.818 0 1112 21.818z"/></svg>
+        <span id="btnWhatsappText">Fazer Pedido via WhatsApp</span>
+      </button>
+      <p class="cart-note">As fotos dos produtos serão enviadas junto com o pedido</p>
+    </div>
+  </aside>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
